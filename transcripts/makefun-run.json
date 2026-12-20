@@ -1,17 +1,11 @@
 {
-  "format": "makefun-run/v1",
-  "competition": "u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96",
-  "repo_url": "https://https://github.com",
-  "commit_sha": "3e9828fe031e653c60c00379a4dee6ebe93df0c3",
-  "harness": "claude-code",
-  "model": "claude-sonnet-4-20250514",
-  "started_at": "2026-12-20T19:07:42.471594Z",
-  "finished_at": "2026-12-20T19:07:42.471594Z",
-  "exit_code": 0,
-  "sessions": [
-    {
-      "path": "session.jsonl",
-      "sha256": "a1014d0500ff68c085f498b9e9b7f8d5168bd500039538614706809f3294a3df"
-    }
-  ]
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Build main.ts, main.mjs, package.json, LICENSE, and README.md for Fastest CSV Dedupe Sprint in Node."
+  },
+  "system_prompt": {
+    "text": "You are an AI coding agent building a clean, fast Node.js CSV deduplicator."
+  },
+  "mcp_servers": [],
+  "declared": {}
 }
